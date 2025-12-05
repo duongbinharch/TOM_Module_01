@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Round">
+        
+    </head>
+    <body>
+        <aside id="sidebar">
+            <img id="company-logo" src="./assets/Binh-Company.svg" alt="Construction Company" style=" width: 400; height: auto;">
+            <ul id="nav-buttons">
+                <li><span class="material-icons-round">maps_home_work</span>Projects</li>
+                <!--The Panel of Users-->
+                <li style="background-color: #969696;"><span class="material-icons-round" >group_add</span>Users</li> 
+                <div class="sidebar-user-panel" style="display: flex; justify-content: space-between; align-items: flex-start ; padding: 0px 30px; margin-bottom: 30px;">
+                    <!-- Grouping the icon with the decription of task -->
+                    <li style="display: flex; column-gap: 15px; align-items: center; background-color: #969696;">
+                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">settings</span>
+                        <p>User Managerment</p>
+                    </li>
+                    <li style="display: flex; column-gap: 15px; align-items: center;">
+                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">vpn_key</span>
+                        <p>Security & Access</p>
+                    </li>
+                    <li style="display: flex; column-gap: 15px; align-items: center;">
+                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">file_upload</span>
+                        <p>Import data</p>
+                    </li>
+                    <li style="display: flex; column-gap: 15px; align-items: center;">
+                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">file_download</span>
+                        <p>Export data</p>
+                    </li>
+                </div>
+        </ul>
+    </aside>
+    <main id="content">
+        <!-- This is the pervious main page of section C2 will be hiden now by: style="display: none;" -->
+        <div class="page" id="project-page" style="display: none;">
+            <dialog id="new-project-modal">
+                <form>
+                    <h2>New Project</h2>
+                    <div class="input-list">
+                        <div class="form-field-container">
+                            <label for="projectName"><span class="material-icons-round">apartment</span>Name</label>
+                            <input type="text" placeholder="What's the name of your project?" id="projectName">
+                            <p style="color : gray; font-size: var(--font-sm); margin-top: 5px; font-style: italic;">TIP: Give it a short name</p>
+                        </div>
+                        <div class="form-field-container">
+                            <label for="decription"><span class="material-icons-round">subject</span>Decription</label>
+                            <textarea cols="30" rows="5" placeholder="Give you project a nice description! So people is jealous about it." id="decription"></textarea>
+                        </div>
+                        <div class="form-field-container">
+                            <label for="role"><span class="material-icons-round">person</span>Role</label>
+                            <select id="role">
+                                <option>Architect</option>
+                                <option>Engineer</option>
+                                <option>Developer</option>
+                            </select>
+                        </div>
+                        <div class="form-field-container">
+                            <label for="status"><span class="material-icons-round">not_listed_location</span>Status</label>
+                            <select id="status">
+                                <option>Pending</option>
+                                <option>Active</option>
+                                <option>Inactive</option>
+                            </select>
+                        </div>
+                        <div class="form-field-container">
+                            <label for="finishDate">
+                                <span class="material-icons-round">calendar_month</span>
+                                Finish Date
+                            </label>
+                            <input type="date" id="finishDate"></input>
+                        </div>
+                        <div id="button-new-project" style="display: flex; margin: 10px 0px 10px auto; column-gap: 10px;">
+                            <button class="button1">Cancel</button>
+                            <button class="button1">Accept</button>
+                        </div>
+                    </div>
+                    
+                </form>
+            </dialog>
+            <header>
+                <h2>Projects</h2>
+                <div>
+                    <button><span class="material-icons-round">add</span>New Project</button>
+                </div>
+            </header>
+            <div id="projects-list">
+                <div class="project-card">
+                    <div class="card-header">
+                        <p style="background-color: #ca8134; padding: 10px; border-radius: 8px; aspect-ratio: 1;">HC</p>
+                        <div>
+                            <h5>Project Name</h5>
+                            <p>Project Description Goes Here...</p>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-header">
+                        <p style="background-color: #ca8134; padding: 10px; border-radius: 8px; aspect-ratio: 1;">HC</p>
+                        <div>
+                            <h5>Project Name</h5>
+                            <p>Project Description Goes Here...</p>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-header">
+                        <p style="background-color: #ca8134; padding: 10px; border-radius: 8px; aspect-ratio: 1;">HC</p>
+                        <div>
+                            <h5>Project Name</h5>
+                            <p>Project Description Goes Here...</p>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-header">
+                        <p style="background-color: #ca8134; padding: 10px; border-radius: 8px; aspect-ratio: 1;">HC</p>
+                        <div>
+                            <h5>Project Name</h5>
+                            <p>Project Description Goes Here...</p>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-header">
+                        <p style="background-color: #ca8134; padding: 10px; border-radius: 8px; aspect-ratio: 1;">HC</p>
+                        <div>
+                            <h5>Project Name</h5>
+                            <p>Project Description Goes Here...</p>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                        <div class="card-property">
+                            <p style="color: #969696;">Status</p>
+                            <p>Active</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- And this is the 2nd page of section C3 for making the project detail page -->
+        <div class="page" id="project-details" style="display: none;">
+            <!-- Same header structure as C2 -->
+            <header>
+                <div>
+                    <h2>Hospital Center</h2>
+                    <p style="color: #969696">Community hospital located at downtown</p>
+                </div>
+            </header>
+            <!-- Under header is the main page content -->
+            <div class="main-page-content">
+                <!-- This will is the project information page as a 1st area on the right side -->
+                <div style="display: flex ; flex-direction: column; row-gap: 30px;">
+                    <!-- The fist this is an panel of project information like name, parameters, progress bar, etc... -->
+                    <div class="dashboard-card" style="padding: 30px 0;">
+                        <!-- An area for the Project text Icon (graphic): HC and 1 button to access the project parameter for editing feature -->
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 0px 30px; margin-bottom: 30px;">
+                            <p style="font-size: 20px; background-color: #ca8134; aspect-ratio: 1; border-radius: 100%; padding: 12px;">HC</p>
+                            <button class="btn-secondary"><p style="width: 100%;">Edit</p></button>
+                        </div>
+                        <!-- An area helps to contain project name,  parameters, progress bar, etc...  -->
+                        <div style="padding: 0 30px">
+                            <!-- An area helps to contain project name-->
+                            <div>
+                                <h5>Hospital Center</h5>
+                                <p>Community hospital located at downtown</p>
+                            </div>
+                            <!-- An area helps to contain parameters-->
+                            <div style="display: flex; column-gap: 30px; padding: 30px 0px; justify-content: space-between;">
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Status</p>
+                                    <p>Active</p>
+                                </div>
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Cost</p>
+                                    <p>$ 2'542.000</p>
+                                </div>
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Role</p>
+                                    <p>Architect</p>
+                                </div>
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Finish Date</p>
+                                    <p>2021-12-31</p>
+                                </div>
+                            </div>
+                            <!-- An area helps to contain progress bar with progress is 80%-->
+                            <div style="background-color: #404040; border-radius: 9999px; overflow: auto;">
+                                <div style="width: 80%; background-color: green; padding: 4px 0; text-align: center;">80%</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- The second panel below 1st one which has the height panel longer, it called To-Do List -->
+                    <div class="dashboard-card" style="flex-grow: 1;">
+                        <!-- the text To-Do list with some icons: search, search bar, plus -->
+                        <div style="padding: 20px 30px; display: flex; align-items: center; justify-content: space-between;">
+                            <h4>To-Do List</h4>
+                            <div style="display: flex; align-items: center; justify-content: end; column-gap: 20px;">
+                                <div style="display: flex; align-items: center; column-gap: 10px;">
+                                    <span class="material-icons-round">search</span>
+                                    <input type="text" placeholder="Search To-Do's by name" style="width: 100%;">
+                                </div>
+                                <span class="material-icons-round">add</span>
+                            </div>
+                        </div>
+                        <!-- This will be the list of tasks -->
+                        <div style="display: flex; flex-direction: column; padding: 10px 30px; row-gap: 20px;">
+                            <div class="todo-item">
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <!-- Grouping the icon with the decription of task -->
+                                    <div style="display: flex; column-gap: 15px; align-items: center;">
+                                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">construction</span>
+                                        <p>Make anything here as you want, even something longer.</p>
+                                    </div>
+                                    <!-- Time-line of task -->
+                                    <p style="text-wrap: nowrap; margin-left: 10px;">Fri, 20 sep</p>
+                                </div>
+                            </div>
+                            <div class="todo-item">
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <!-- Grouping the icon with the decription of task -->
+                                    <div style="display: flex; column-gap: 15px; align-items: center;">
+                                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">construction</span>
+                                        <p>Another textnote just for testing.</p>
+                                    </div>
+                                    <!-- Time-line of task -->
+                                    <p style="text-wrap: nowrap; margin-left: 10px;">Fri, 20 Oct</p>
+                                </div>
+                            </div>
+                            <div class="todo-item">
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <!-- Grouping the icon with the decription of task -->
+                                    <div style="display: flex; column-gap: 15px; align-items: center;">
+                                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">construction</span>
+                                        <p>Another textnote just for testing.</p>
+                                    </div>
+                                    <!-- Time-line of task -->
+                                    <p style="text-wrap: nowrap; margin-left: 10px;">Fri, 20 Oct</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- This is the main 3D view of IFC viewer as 2nd area on the left side -->
+            <div id="viewer-container" class="dashboard-card"></div>
+            </div>
+        </div>
+        <!-- And this is the 3rd page of section C3 for users detail page -->
+        <div class="page" id="user-details">
+            <!-- Same header structure as C2 -->
+            <header>
+                <div>
+                    <h2>Users > User Managerment</h2>
+                    <p style="color: #969696">Manage your team members and their account permisisons here</p>
+                </div>
+            </header>
+            <!-- Under header is the main page content -->
+            <div class="main-page-content">
+                <!-- This will is the project information page as a 1st area on the right side -->
+                <div style="display: flex ; flex-direction: column; row-gap: 30px;">
+                    <!-- The fist panel of project information like name, parameters, progress bar, etc... -->
+                    <div class="dashboard-card" style="padding: 10px 0;">
+                        <!-- An area for the Project text Icon (graphic): HC and 1 button to access the project parameter for editing feature -->
+                        <div style="display: flex; justify-content: space-between; align-items: center; padding: 0px 30px; margin-bottom: 30px;">
+                            <p style="font-size: 20px; background-color: #ca8134; aspect-ratio: 1; border-radius: 100%; padding: 12px;">HC</p>
+                            <button class="btn-secondary"><p style="width: 100%;">Edit</p></button>
+                        </div>
+                        <!-- An area helps to contain project name,  parameters, progress bar, etc...  -->
+                        <div style="padding: 0 30px">
+                            <!-- An area helps to contain project name-->
+                            <div>
+                                <h5>Hospital Center</h5>
+                                <p>Community hospital located at downtown</p>
+                            </div>
+                            <!-- An area helps to contain parameters-->
+                            <div style="display: flex; column-gap: 30px; padding: 30px 0px; justify-content: space-between;">
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Status</p>
+                                    <p>Active</p>
+                                </div>
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Cost</p>
+                                    <p>$ 2'542.000</p>
+                                </div>
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Role</p>
+                                    <p>Architect</p>
+                                </div>
+                                <div>
+                                    <p style="color: #969696; font-size: var(--font-sm);">Finish Date</p>
+                                    <p>2021-12-31</p>
+                                </div>
+                            </div>
+                            <!-- An area helps to contain progress bar with progress is 80%-->
+                            <div style="background-color: #404040; border-radius: 9999px; overflow: auto;">
+                                <div style="width: 80%; background-color: green; padding: 4px 0; text-align: center;">80%</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- the 2nd panel of search bar with some icons: All users with Total No., Search symbol, Search Bar, Fileter -->
+                    <div class="User-card" style="padding: 10px 0;">
+                        <!-- the search bar with some icons: All users with Total No., Search symbol, Search Bar, Fileter -->
+                        <div style="padding: 20px 30px; display: flex; align-items: center; justify-content: space-between;">
+                            <div style="display: flex; align-items: center; justify-content: end; column-gap: 20px;">
+                                <h4>All users in project:</h4>
+                                <p style="width:max-content; color: #686868; font-size: 20px;">3</p>
+                            </div>
+                            <div style="display: flex; align-items: center; justify-content: end; column-gap: 20px;">
+                                <div style="display: flex; align-items: center; column-gap: 10px;">
+                                    <span class="material-icons-round">search</span>
+                                    <input type="text" placeholder="Search user by name" style="width: 100%;">
+                                </div>
+                                <div style="display: flex; column-gap: 15px; align-items: center;">
+                                    <button class="btn-third" style="background-color: #686868;">
+                                        <span class="material-icons-round">filter_alt</span>
+                                        <p style="width:max-content;">Filter</p>
+                                    </button>
+                                    <button class="btn-third" style="background-color: #1f1d1d;">
+                                        <span class="material-icons-round">add</span>
+                                        <p style="width:max-content;">Add</p>
+                                    </button>      
+                                    <button class="btn-third" style="background-color: #1f1d1d;">
+                                        <span class="material-icons-round">delete</span>
+                                        <p style="width:max-content;">Remove</p>
+                                    </button> 
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <!-- The 3rd panel below 2nd one which has the height panel longer, it called Users List -->
+                    <div class="User-list" style="flex-grow: 1;">
+                        <!-- This will be the list of users -->
+                        <div style="padding: 10px 30px; row-gap: 20px;">
+                            
+                            <!--This is the table of userlist-->
+                            <table style="width:100%; row-gap: 20px;">
+                                <!-- The header of table -->
+                                <tr>
+                                  <th style="text-align: left; display: flex; column-gap: 15px; align-items: center;">
+                                    <!-- Checkbox for interection-->
+                                    <input type="checkbox" name="myCheckbox" value="user" style="display: inline-block; width: 20px; height: 20px; border: 2px solid #686868; border-radius: 4px; cursor: pointer; background-color: transparent;">
+                                    <label for = "user">User Name</label>
+                                  </th>
+
+                                  <th style="text-align: left; width: 40%;">
+                                    <!-- Access Permission -->Access Permission
+                                    </div>
+                                  </th>
+
+                                  <th style="text-align: left; width: 15%;">
+                                    <!-- Group of Last active -->
+                                    <div style="display: flex; column-gap: 15px; align-items: center;">
+                                        <p>Last active</p>
+                                        <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">keyboard_arrow_down</span>
+                                    </div>
+                                  </th>
+                                  
+                                  <th style="text-align: right; display: flex; column-gap: 15px; align-items: center; flex-direction: row-reverse;">
+                                    <!-- Group of Date added -->
+                                    <p>Date added</p>
+                                    <span class="material-icons-round" style="padding: 10px; background-color: #686868; border-radius: 10px;">more_time</span>
+                                  </th>
+                                </tr>
+                                
+                                <!-- 1st Person -->
+                                <tr>
+                                    <td><!-- Checkbox for interection-->
+                                        <label style="display: flex; column-gap: 15px; align-items: center;">
+                                            <input type="checkbox" name="myCheckbox" value="yes" style="width: 20px; height: 20px; border: 2px solid #686868; border-radius: 4px; cursor: pointer; background-color: transparent;">
+                                            <img id="company-logo" src="./assets/User-1.svg" alt="User 1" style=" width: 50px; height: auto;">
+                                            <div>
+                                                <h5>Binh DUONG DUY</h5>
+                                                <p style="color: #969696">binhduong.arch@opencompany.com</p>
+                                            </div>
+                                        </label>
+                                    </td>
+                                  <td style="height: 70px;"><!-- Access Permission -->
+                                    <div class="box-access-permission" style="display: flex; column-gap: 15px; align-items: center;">
+                                        <!-- Admin -->
+                                        <button class="btn-secondary" style="background-color: transparent; display: flex; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                            <p style="width:max-content; color: green;">Admin</p>
+                                        </button>
+                                        <!-- Edit -->
+                                        <button class="btn-secondary" style="background-color: transparent; display: flex; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                            <p style="width:max-content; color: blue;">Edit</p>
+                                        </button>
+                                        <!-- Viewer -->
+                                        <button class="btn-secondary" style="background-color: transparent; display: flex; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                            <p style="width:max-content; color:  rgb(203, 241, 100);">Viewer</p>
+                                        </button>      
+                                    </div></td>
+                                  <td><!-- Last active -->
+                                    <p class="box-access-permission" style="align-items: center; column-gap: 10px;">Nov 4, 2024</p></td>
+                                  <td style="text-align: right;"><!-- Last active --><p style="align-items: center; column-gap: 10px;">July 4, 2021</p></td>
+                                </tr>
+
+                                <!-- 2nd Person -->
+                                <tr>
+                                    <td><!-- Checkbox for interection-->
+                                        <label style="display: flex; column-gap: 15px; align-items: center;">
+                                            <input type="checkbox" name="myCheckbox" value="yes" style="width: 20px; height: 20px; border: 2px solid #686868; border-radius: 4px; cursor: pointer; background-color: transparent;">
+                                            <img id="company-logo" src="./assets/User-2.svg" alt="User 2" style=" width: 50px; height: auto;">
+                                            <div>
+                                                <h5>Linda LEE</h5>
+                                                <p style="color: #969696">lindalee.arch@opencompany.com</p>
+                                            </div>
+                                        </label>
+                                    </td>
+                                    <td style="height: 70px;"><!-- Access Permission -->
+                                      <div class="box-access-permission" style="display: flex; column-gap: 15px; align-items: center;">
+                                          <!-- No Admin -->
+                                          <button class="btn-secondary" style="background-color: transparent; display: none; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                              <p style="width:max-content; color: green;">Admin</p>
+                                          </button>
+                                          <!-- Edit -->
+                                          <button class="btn-secondary" style="background-color: transparent; display: flex; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                              <p style="width:max-content; color: blue;">Edit</p>
+                                          </button>
+                                          <!-- Viewer -->
+                                          <button class="btn-secondary" style="background-color: transparent; display: flex; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                              <p style="width:max-content; color:  rgb(203, 241, 100);">Viewer</p>
+                                          </button>      
+                                      </div></td>
+                                    <td><!-- Last active -->
+                                      <p class="box-access-permission" style="align-items: center; column-gap: 10px;">Nov 4, 2024</p></td>
+                                    <td style="text-align: right;"><!-- Last active --><p style="align-items: center; column-gap: 10px;">July 4, 2021</p></td>
+                                  </tr>
+
+                                <!-- 3rd Person -->
+                                <tr>
+                                    <td><!-- Checkbox for interection-->
+                                        <label style="display: flex; column-gap: 15px; align-items: center;">
+                                            <input type="checkbox" name="myCheckbox" value="yes" style="width: 20px; height: 20px; border: 2px solid #686868; border-radius: 4px; cursor: pointer; background-color: transparent;">
+                                            <img id="company-logo" src="./assets/User-3.svg" alt="User 3" style=" width: 50px; height: auto;">
+                                            <div>
+                                                <h5>Amit ROY</h5>
+                                                <p style="color: #969696">amitroy.struc@opencompany.com</p>
+                                            </div>
+                                        </label>
+                                    </td>
+                                    <td style="height: 70px;"><!-- Access Permission -->
+                                      <div class="box-access-permission" style="display: flex; column-gap: 15px; align-items: center;">
+                                          <!-- No Admin -->
+                                          <button class="btn-secondary" style="background-color: transparent; display: none; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                              <p style="width:max-content; color: green;">Admin</p>
+                                          </button>
+                                          <!-- Edit -->
+                                          <button class="btn-secondary" style="background-color: transparent; display: none; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                              <p style="width:max-content; color: blue;">Edit</p>
+                                          </button>
+                                          <!-- Viewer -->
+                                          <button class="btn-secondary" style="background-color: transparent; display: flex; justify-content: center; align-items: center; padding: 10px 20px; cursor: pointer;">
+                                              <p style="width:max-content; color: rgb(203, 241, 100);">Viewer</p>
+                                          </button>      
+                                      </div></td>
+                                    <td><!-- Last active -->
+                                      <p class="box-access-permission" style="align-items: center; column-gap: 10px;">Nov 4, 2024</p></td>
+                                    <td style="text-align: right;"><!-- Last active --><p style="align-items: center; column-gap: 10px;">July 15, 2021</p></td>
+                                  </tr>
+
+                            </table>
+                            
+                        </div>
+                    </div>
+                </div>
+
+            
+            
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
